@@ -5,7 +5,7 @@ The key is read from openrouter.config.json (api_key) or OPENROUTER_API_KEY.
 It is never printed. Images are downscaled before sending to keep tokens low.
 
 Examples:
-  python prism-work/vision/ask_vision.py --image "references/references for graphics design/1000333668.jpg"
+  python prism-work/vision/ask_vision.py --image "docs/samples/philosophy-01-hook.png"
   python prism-work/vision/ask_vision.py --image frame1.jpg --image frame2.jpg --prompt "Describe the layout and style."
   python prism-work/vision/ask_vision.py --image poster.jpg --json
   python prism-work/vision/ask_vision.py --image poster.jpg --dry-run
@@ -122,7 +122,14 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="Resize and show the images without calling the API.")
     args = ap.parse_args()
 
-    cfg = load_config(Path(args.config))
+    cfg_path = Path(args.config)
+    # A clean clone has no live config. ``--dry-run`` still works by reading
+    # the blank example so people can inspect images before adding a key.
+    if args.dry_run and not cfg_path.exists() and cfg_path == DEFAULT_CONFIG:
+        example = ROOT / "openrouter.config.example.json"
+        if example.exists():
+            cfg_path = example
+    cfg = load_config(cfg_path)
     max_images = int(cfg.get("max_images", 4))
     max_side = int(cfg.get("max_image_side", 768))
     quality = int(cfg.get("jpeg_quality", 75))

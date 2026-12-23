@@ -4,6 +4,8 @@
 
 **What is built today:** the **video agent** (Remotion renderer + local AI voice + an agent operating brief) and the **graphics/editorial-cover system**. Copywriting, motion-design planning and a content calendar are roadmap items, not working modules yet.
 
+**New here?** Follow the full clone-and-install guide: **[INSTALL.md](INSTALL.md)**. It covers Node, Python, FFmpeg, agent setup, manual commands, OpenRouter, local voice, Whisper and troubleshooting.
+
 [![Prism sample](docs/samples/philosophy-01-hook.png)](docs/samples/philosophy-clarity.mp4)
 
 > The sample above is **“Clarity Under Pressure”** — a 42.9 s vertical philosophy video made with the video agent. Watch it at [docs/samples/philosophy-clarity.mp4](docs/samples/philosophy-clarity.mp4). More clean stills are in [docs/samples](docs/samples/).
@@ -27,6 +29,8 @@ If you use another agent or another vision provider, you can adapt the tools —
 | `prism-work/voice/` | Free local Kokoro 82M voice script and model downloader; 54 voices. |
 | `prism-work/vision/` | OpenRouter vision helper: one image or a few frames at 768 px, returns text plus model and cost. |
 | `prism-work/graphics/` | Editorial-cover compositor and graphics notes. |
+| `prism-work/transcribe/` | Local faster-whisper word timings for captions. |
+| `INSTALL.md` | Full setup for an agent or a plain terminal, including Windows/macOS/Linux commands. |
 | `docs/PRISM_BRIEF.md` | The sanitized operating manual for the agent. Read this first. |
 | `AGENTS.md` | Short orientation for a new coding agent. |
 | `docs/samples/` | The philosophy-video sample, clean stills and its plan. |
@@ -34,7 +38,16 @@ If you use another agent or another vision provider, you can adapt the tools —
 
 The repo deliberately does **not** include this project's private footage, voice notes, family/community photos, personal names, private reference downloads or live keys. The sample video uses the approved mountain footage and a synthetic AI voice; the editorial-cover portraits were kept out.
 
-## Quick start
+## Quick start (terminal)
+
+Full instructions for a fresh machine, and for running through an agent, are in **[INSTALL.md](INSTALL.md)**. The short version:
+
+```bash
+git clone https://github.com/magetech904/Prism.git
+cd Prism
+```
+
+If you are using an agent (Claude Code, Codex, DeepSeek Harness, Cursor, etc.), open the folder and give it the setup prompt from INSTALL.md. It should read [AGENTS.md](AGENTS.md), install dependencies and render the demo.
 
 ### 1. The renderer (video)
 
@@ -70,7 +83,16 @@ python prism-work/voice/kokoro_tts.py --text "Your script." --voice af_heart --o
 
 See [prism-work/voice/README.md](prism-work/voice/README.md) for the voice list and the calm/energetic picks.
 
-### 4. Graphics
+### 4. Word timings (Whisper)
+
+```powershell
+python -m pip install -r requirements.txt
+python prism-work/transcribe/transcribe.py my-voice.wav --out my-voice-words.json
+```
+
+See [prism-work/transcribe/README.md](prism-work/transcribe/README.md). The first run downloads the `small.en` model unless you pass a local model path.
+
+### 5. Graphics
 
 ```powershell
 python prism-work/graphics/editorial_cover.py --help

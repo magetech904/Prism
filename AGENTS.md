@@ -1,10 +1,10 @@
 # AGENTS.md — quick orientation for a coding agent
 
-You are working on **Prism**, an agentic creative studio. Read [docs/PRISM_BRIEF.md](docs/PRISM_BRIEF.md) before planning any video/graphic work; it is the operating manual (startup check, voice, templates, critic loop, budgets).
+You are working on **Prism**, an agentic creative studio. Read [INSTALL.md](INSTALL.md) for setup, then [docs/PRISM_BRIEF.md](docs/PRISM_BRIEF.md) before planning any video/graphic work; it is the operating manual (startup check, voice, templates, critic loop, budgets).
 
 ## Current state
 
-- **Working:** video agent in `prism-render/`, local Kokoro voice in `prism-work/voice/`, OpenRouter vision helper in `prism-work/vision/`, editorial-cover compositor in `prism-work/graphics/`, style notes in `references/templates/`.
+- **Working:** video agent in `prism-render/`, local Kokoro voice in `prism-work/voice/`, OpenRouter vision helper in `prism-work/vision/`, Whisper word timings in `prism-work/transcribe/`, editorial-cover compositor in `prism-work/graphics/`, style notes in `references/templates/`.
 - **Not built yet:** copywriting, motion-design planning, content calendar, transitions, music/ducking, sound hits, progress bars, end cards.
 
 ## Rules for agents
@@ -29,7 +29,9 @@ npm run frames -- samples/test-plan.json 1.6,8.8,26.5,34.8
 ```
 
 ```powershell
+python -m pip install -r requirements.txt
 python prism-work/voice/kokoro_tts.py --text "..." --voice af_heart --out voice.wav
+python prism-work/transcribe/transcribe.py voice.wav --out voice-words.json
 python prism-work/vision/ask_vision.py --image path/to/image.jpg
 python prism-work/graphics/editorial_cover.py --help
 ```

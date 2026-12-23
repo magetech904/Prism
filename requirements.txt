@@ -1,0 +1,5 @@
+# Prism Python tools (video rendering itself is Node/Remotion)
+kokoro-onnx>=0.4.7
+faster-whisper>=1.2.1
+pillow>=10.0.0
+requests>=2.31.0
