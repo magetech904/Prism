@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="compass-rose-title compass-rose-desc">
+  <title id="compass-rose-title">Compass rose sticker</title>
+  <desc id="compass-rose-desc">A retro compass medallion: a faceted eight-point star with four long gold-and-ember cardinal points and four short cream-and-ember diagonal points, behind a deep-pine dial ring marked with a cream N and eight cream tick marks, around a cream-and-yellow jewel, all inside a thick cream die-cut edge.</desc>
+
+  <!-- 1. Subtle hard offset shadow: the whole die-cut silhouette pushed down-right. -->
+  <g transform="translate(3 7)" fill="#0C1A16" opacity="0.22">
+    <circle cx="256" cy="256" r="146"/>
+    <path d="M 480 256 L 363.17 300.39 L 391.76 391.76 L 300.39 363.17 L 256 480 L 211.61 363.17 L 120.24 391.76 L 148.83 300.39 L 32 256 L 148.83 211.61 L 120.24 120.24 L 211.61 148.83 L 256 32 L 300.39 148.83 L 391.76 120.24 L 363.17 211.61 Z"/>
+  </g>
+
+  <!-- 2. Cream die-cut halo (the union of the dial's halo disc and the star's halo). -->
+  <circle cx="256" cy="256" r="146" fill="#FFF8E7"/>
+  <path d="M 480 256 L 363.17 300.39 L 391.76 391.76 L 300.39 363.17 L 256 480 L 211.61 363.17 L 120.24 391.76 L 148.83 300.39 L 32 256 L 148.83 211.61 L 120.24 120.24 L 211.61 148.83 L 256 32 L 300.39 148.83 L 391.76 120.24 L 363.17 211.61 Z" fill="#FFF8E7"/>
+
+  <!-- 3. Deep-pine star silhouette, 14 px thick beyond the colour fills. -->
+  <path d="M 462 256 L 346.54 293.5 L 379.04 379.04 L 293.5 346.54 L 256 462 L 218.5 346.54 L 132.96 379.04 L 165.46 293.5 L 50 256 L 165.46 218.5 L 132.96 132.96 L 218.5 165.46 L 256 50 L 293.5 165.46 L 379.04 132.96 L 346.54 218.5 Z" fill="#0C1A16"/>
+
+  <!-- 4. Faceted star arms. Lit facets face the upper-left; shade facets are ember.
+       Long arms: yellow / ember. Short arms: cream / ember. -->
+  <path d="M 256 256 L 448 256 L 333.61 288.15 Z M 256 256 L 288.15 333.61 L 256 448 Z M 256 256 L 178.39 288.15 L 64 256 Z M 256 256 L 256 64 L 288.15 178.39 Z" fill="#FF6B3D"/>
+  <path d="M 256 256 L 369.14 369.14 L 288.15 333.61 Z M 256 256 L 223.85 333.61 L 142.86 369.14 Z M 256 256 L 178.39 223.85 L 142.86 142.86 Z M 256 256 L 369.14 142.86 L 333.61 223.85 Z" fill="#FF6B3D"/>
+  <path d="M 256 256 L 333.61 223.85 L 448 256 Z M 256 256 L 256 448 L 223.85 333.61 Z M 256 256 L 64 256 L 178.39 223.85 Z M 256 256 L 223.85 178.39 L 256 64 Z" fill="#FFD447"/>
+  <path d="M 256 256 L 333.61 288.15 L 369.14 369.14 Z M 256 256 L 142.86 369.14 L 178.39 288.15 Z M 256 256 L 142.86 142.86 L 223.85 178.39 Z M 256 256 L 288.15 178.39 L 369.14 142.86 Z" fill="#FFF8E7"/>
+
+  <!-- 5. Deep-pine dial ring, 48 px thick, sitting in front of the star arms. -->
+  <circle cx="256" cy="256" r="104" fill="none" stroke="#0C1A16" stroke-width="48"/>
+
+  <!-- 6. Eight tick marks, one between each pair of arms. -->
+  <path d="M 342.84 291.97 L 363.17 300.39 M 291.97 342.84 L 300.39 363.17 M 220.03 342.84 L 211.61 363.17 M 169.16 291.97 L 148.83 300.39 M 169.16 220.03 L 148.83 211.61 M 220.03 169.16 L 211.61 148.83 M 291.97 169.16 L 300.39 148.83 M 342.84 220.03 L 363.17 211.61" fill="none" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- 7. North mark: a bold, drawn "N" (no font needed), 30 × 38 with 10.5 px stems.
+       It is centred on the ring's top band and keeps 5 px of air to each ring edge. -->
+  <path d="M 241 133 L 251.5 133 L 251.5 171 L 241 171 Z M 260.5 133 L 271 133 L 271 171 L 260.5 171 Z M 241 133 L 254.38 133 L 271 171 L 257.62 171 Z" fill="#FFF8E7" fill-rule="nonzero"/>
+
+  <!-- 8. Center jewel: ink rim, cream setting, ink keyline, yellow stone and a cream
+       catchlight. Its 41 px radius hides where the facets meet. -->
+  <circle cx="256" cy="256" r="41" fill="#0C1A16"/>
+  <circle cx="256" cy="256" r="34" fill="#FFF8E7"/>
+  <circle cx="256" cy="256" r="24" fill="#0C1A16"/>
+  <circle cx="256" cy="256" r="17.5" fill="#FFD447"/>
+  <circle cx="250" cy="250" r="5.5" fill="#FFF8E7"/>
+</svg>

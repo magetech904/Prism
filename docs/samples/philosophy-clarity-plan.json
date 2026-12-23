@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "source": "source/philosophy-clarity.mp4",
+    "start": 0,
+    "end": 42.91,
+    "size": {
+      "width": 1080,
+      "height": 1920
+    },
+    "fps": 30,
+    "palette": {
+      "bg": "#070D14",
+      "accent": "#57E0F2",
+      "text": "#F5F1E8",
+      "alt": "#A7B4BF"
+    },
+    "font": "Bricolage Grotesque",
+    "colorGrade": "cool"
+  },
+  "words": "philosophy-words.json",
+  "events": [
+    {
+      "t": 0.0,
+      "dur": 2.1,
+      "type": "hook_card",
+      "props": {
+        "text": "A CHILD SEES\nTHE WORLD\nAS SIMPLE.",
+        "style": "slam",
+        "color": "text",
+        "position": "center"
+      }
+    },
+    {
+      "t": 2.1,
+      "dur": 23.1,
+      "type": "captions",
+      "props": {
+        "style": "word_highlight",
+        "maxWordsPerLine": 3,
+        "position": "lower_third",
+        "activeColor": "accent",
+        "fontSize": 84,
+        "stroke": 6,
+        "shadow": true
+      }
+    },
+    {
+      "t": 10.5,
+      "dur": 1.5,
+      "type": "zoom_punch",
+      "props": {
+        "scale": 1.1,
+        "inDur": 0.3,
+        "holdDur": 0.35,
+        "outDur": 0.65,
+        "ease": "gentle",
+        "focus": "center"
+      }
+    },
+    {
+      "t": 25.2,
+      "dur": 3.96,
+      "type": "hook_card",
+      "props": {
+        "text": "THE ISSUE IS NOT\nABOUT HOW THE WORLD IS,\nBUT ABOUT HOW YOU ARE.",
+        "style": "slide",
+        "color": "text",
+        "position": "center"
+      }
+    },
+    {
+      "t": 29.16,
+      "dur": 13.75,
+      "type": "captions",
+      "props": {
+        "style": "word_highlight",
+        "maxWordsPerLine": 3,
+        "position": "lower_third",
+        "activeColor": "accent",
+        "fontSize": 84,
+        "stroke": 6,
+        "shadow": true
+      }
+    },
+    {
+      "t": 34.1,
+      "dur": 1.5,
+      "type": "zoom_punch",
+      "props": {
+        "scale": 1.12,
+        "inDur": 0.28,
+        "holdDur": 0.37,
+        "outDur": 0.58,
+        "ease": "gentle",
+        "focus": "center"
+      }
+    }
+  ]
+}

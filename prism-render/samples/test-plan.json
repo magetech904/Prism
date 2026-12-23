@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "source": "source/sample-25s.mp4",
+    "start": 0,
+    "end": 25,
+    "size": {
+      "width": 1080,
+      "height": 1920
+    },
+    "fps": 30,
+    "palette": {
+      "bg": "#07151F",
+      "accent": "#F0C36A",
+      "text": "#F7F3E8",
+      "alt": "#57D8E6"
+    },
+    "font": "Bricolage Grotesque",
+    "colorGrade": "cool"
+  },
+  "words": "test-words.json",
+  "events": [
+    {
+      "t": 0,
+      "dur": 2.1,
+      "type": "hook_card",
+      "props": {
+        "text": "MAKE IT\nCLEAR.",
+        "style": "slam",
+        "color": "text",
+        "position": "center"
+      }
+    },
+    {
+      "t": 2.1,
+      "dur": 22.9,
+      "type": "captions",
+      "props": {
+        "style": "word_highlight",
+        "maxWordsPerLine": 3,
+        "position": "lower_third",
+        "activeColor": "accent",
+        "fontSize": 82,
+        "stroke": 6,
+        "shadow": true
+      }
+    },
+    {
+      "t": 3.9,
+      "dur": 1.4,
+      "type": "zoom_punch",
+      "props": {
+        "scale": 1.13,
+        "inDur": 0.28,
+        "holdDur": 0.36,
+        "outDur": 0.56,
+        "ease": "smooth",
+        "focus": "center"
+      }
+    },
+    {
+      "t": 10.9,
+      "dur": 3.0,
+      "type": "sticker_pop",
+      "props": {
+        "asset": "compass-rose.svg",
+        "pos": {
+          "x": 68,
+          "y": 32
+        },
+        "size": 300,
+        "anim": "bounce_in",
+        "exitAnim": "fade"
+      }
+    },
+    {
+      "t": 11.5,
+      "dur": 1.8,
+      "type": "doodle_draw",
+      "props": {
+        "shape": "circle",
+        "pos": {
+          "x": 68,
+          "y": 32
+        },
+        "size": 380,
+        "color": "accent",
+        "strokeWidth": 14,
+        "drawDur": 1.15,
+        "wobble": 0.7
+      }
+    },
+    {
+      "t": 18.0,
+      "dur": 1.5,
+      "type": "zoom_punch",
+      "props": {
+        "scale": 1.16,
+        "inDur": 0.26,
+        "holdDur": 0.42,
+        "outDur": 0.6,
+        "ease": "snappy",
+        "focus": {
+          "x": 58,
+          "y": 42
+        }
+      }
+    },
+    {
+      "t": 18.0,
+      "dur": 3.0,
+      "type": "sticker_pop",
+      "props": {
+        "asset": "light-spark.svg",
+        "pos": {
+          "x": 78,
+          "y": 57
+        },
+        "size": 270,
+        "anim": "spin_in",
+        "exitAnim": "pop_out"
+      }
+    },
+    {
+      "t": 18.35,
+      "dur": 2.2,
+      "type": "doodle_draw",
+      "props": {
+        "shape": "arrow_curved",
+        "pos": {
+          "x": 56,
+          "y": 58
+        },
+        "size": 300,
+        "color": "accent",
+        "strokeWidth": 13,
+        "drawDur": 0.95,
+        "wobble": 0.75
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+openrouter.config.json
+*.key
+
+# Node / build
+node_modules/
+out/
+dist/
+.cache/
+
+# Local models and large derived files
+prism-work/models/
+prism-work/voice/models/
+*.onnx
+*.safetensors
+*.bin
+
+# Personal media and private run artifacts
+attachments/
+references/references for graphics design/
+*.m4a
+*.wav
+*.mp3
+prism-work/*/voice/
+prism-work/*/review*/
+prism-work/*/review-frames/
+prism-work/*/review-final/
+prism-work/vision/graphics-vision/
+prism-work/vision/cover-reviews/
+prism-work/vision/attachments-vision/
+prism-work/fear-cream/
+prism-work/philosophy/video-only.mp4
+prism-work/philosophy/voice*.wav
+prism-work/philosophy/review*/
+
+# Logs / temps
+*.log
+*.tmp
+.DS_Store

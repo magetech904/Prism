@@ -1,0 +1,487 @@
+[
+  {
+    "word": "A",
+    "start": 2.1,
+    "end": 2.28
+  },
+  {
+    "word": "child",
+    "start": 2.28,
+    "end": 2.66
+  },
+  {
+    "word": "sees",
+    "start": 2.66,
+    "end": 3.0
+  },
+  {
+    "word": "the",
+    "start": 3.0,
+    "end": 3.22
+  },
+  {
+    "word": "world",
+    "start": 3.22,
+    "end": 3.44
+  },
+  {
+    "word": "as",
+    "start": 3.44,
+    "end": 3.64
+  },
+  {
+    "word": "simple,",
+    "start": 3.64,
+    "end": 4.02
+  },
+  {
+    "word": "no",
+    "start": 4.5,
+    "end": 4.68
+  },
+  {
+    "word": "taxes,",
+    "start": 4.68,
+    "end": 5.24
+  },
+  {
+    "word": "no",
+    "start": 5.76,
+    "end": 5.96
+  },
+  {
+    "word": "work",
+    "start": 5.96,
+    "end": 6.26
+  },
+  {
+    "word": "protected",
+    "start": 6.26,
+    "end": 6.82
+  },
+  {
+    "word": "free",
+    "start": 6.82,
+    "end": 7.18
+  },
+  {
+    "word": "from",
+    "start": 7.18,
+    "end": 7.44
+  },
+  {
+    "word": "care,",
+    "start": 7.44,
+    "end": 7.74
+  },
+  {
+    "word": "but",
+    "start": 7.92,
+    "end": 8.0
+  },
+  {
+    "word": "that",
+    "start": 8.0,
+    "end": 8.2
+  },
+  {
+    "word": "simplicity",
+    "start": 8.2,
+    "end": 8.64
+  },
+  {
+    "word": "is",
+    "start": 8.64,
+    "end": 9.04
+  },
+  {
+    "word": "partly",
+    "start": 9.04,
+    "end": 9.4
+  },
+  {
+    "word": "blindness.",
+    "start": 9.4,
+    "end": 9.98
+  },
+  {
+    "word": "Then",
+    "start": 10.52,
+    "end": 10.64
+  },
+  {
+    "word": "adulthood",
+    "start": 10.64,
+    "end": 11.02
+  },
+  {
+    "word": "arrives,",
+    "start": 11.02,
+    "end": 11.6
+  },
+  {
+    "word": "responsibility,",
+    "start": 11.9,
+    "end": 12.4
+  },
+  {
+    "word": "work,",
+    "start": 12.98,
+    "end": 13.2
+  },
+  {
+    "word": "relationships,",
+    "start": 13.7,
+    "end": 14.2
+  },
+  {
+    "word": "discrimination,",
+    "start": 14.48,
+    "end": 14.98
+  },
+  {
+    "word": "war,",
+    "start": 15.5,
+    "end": 15.76
+  },
+  {
+    "word": "inequality.",
+    "start": 16.08,
+    "end": 16.56
+  },
+  {
+    "word": "The",
+    "start": 17.28,
+    "end": 17.4
+  },
+  {
+    "word": "romantic",
+    "start": 17.4,
+    "end": 17.86
+  },
+  {
+    "word": "view",
+    "start": 17.86,
+    "end": 18.22
+  },
+  {
+    "word": "ends",
+    "start": 18.22,
+    "end": 18.66
+  },
+  {
+    "word": "and",
+    "start": 18.66,
+    "end": 18.88
+  },
+  {
+    "word": "is",
+    "start": 18.88,
+    "end": 19.0
+  },
+  {
+    "word": "replaced",
+    "start": 19.0,
+    "end": 19.4
+  },
+  {
+    "word": "by",
+    "start": 19.4,
+    "end": 19.74
+  },
+  {
+    "word": "cruel",
+    "start": 19.74,
+    "end": 20.1
+  },
+  {
+    "word": "realism.",
+    "start": 20.1,
+    "end": 20.74
+  },
+  {
+    "word": "So",
+    "start": 21.3,
+    "end": 21.42
+  },
+  {
+    "word": "the",
+    "start": 21.42,
+    "end": 21.58
+  },
+  {
+    "word": "philosopher's",
+    "start": 21.58,
+    "end": 22.06
+  },
+  {
+    "word": "claim",
+    "start": 22.06,
+    "end": 22.52
+  },
+  {
+    "word": "sounds",
+    "start": 22.52,
+    "end": 22.96
+  },
+  {
+    "word": "childish",
+    "start": 22.96,
+    "end": 23.56
+  },
+  {
+    "word": "until",
+    "start": 23.56,
+    "end": 24.14
+  },
+  {
+    "word": "you",
+    "start": 24.14,
+    "end": 24.38
+  },
+  {
+    "word": "hear",
+    "start": 24.38,
+    "end": 24.6
+  },
+  {
+    "word": "this.",
+    "start": 24.6,
+    "end": 24.98
+  },
+  {
+    "word": "The",
+    "start": 25.52,
+    "end": 25.68
+  },
+  {
+    "word": "issue",
+    "start": 25.68,
+    "end": 26.02
+  },
+  {
+    "word": "is",
+    "start": 26.02,
+    "end": 26.22
+  },
+  {
+    "word": "not",
+    "start": 26.22,
+    "end": 26.44
+  },
+  {
+    "word": "about",
+    "start": 26.44,
+    "end": 26.68
+  },
+  {
+    "word": "how",
+    "start": 26.68,
+    "end": 26.92
+  },
+  {
+    "word": "the",
+    "start": 26.92,
+    "end": 27.1
+  },
+  {
+    "word": "world",
+    "start": 27.1,
+    "end": 27.38
+  },
+  {
+    "word": "is,",
+    "start": 27.38,
+    "end": 27.72
+  },
+  {
+    "word": "but",
+    "start": 27.76,
+    "end": 27.92
+  },
+  {
+    "word": "about",
+    "start": 27.92,
+    "end": 28.2
+  },
+  {
+    "word": "how",
+    "start": 28.2,
+    "end": 28.5
+  },
+  {
+    "word": "you",
+    "start": 28.5,
+    "end": 28.78
+  },
+  {
+    "word": "are.",
+    "start": 28.78,
+    "end": 29.16
+  },
+  {
+    "word": "Adulthood",
+    "start": 29.16,
+    "end": 29.94
+  },
+  {
+    "word": "does",
+    "start": 29.94,
+    "end": 30.22
+  },
+  {
+    "word": "not",
+    "start": 30.22,
+    "end": 30.44
+  },
+  {
+    "word": "have",
+    "start": 30.44,
+    "end": 30.68
+  },
+  {
+    "word": "to",
+    "start": 30.68,
+    "end": 30.82
+  },
+  {
+    "word": "mean",
+    "start": 30.82,
+    "end": 31.08
+  },
+  {
+    "word": "losing",
+    "start": 31.08,
+    "end": 31.48
+  },
+  {
+    "word": "simplicity",
+    "start": 31.48,
+    "end": 32.08
+  },
+  {
+    "word": "forever.",
+    "start": 32.08,
+    "end": 32.68
+  },
+  {
+    "word": "It",
+    "start": 33.4,
+    "end": 33.42
+  },
+  {
+    "word": "can",
+    "start": 33.42,
+    "end": 33.56
+  },
+  {
+    "word": "mean",
+    "start": 33.56,
+    "end": 33.78
+  },
+  {
+    "word": "choosing",
+    "start": 33.78,
+    "end": 34.22
+  },
+  {
+    "word": "clarity",
+    "start": 34.22,
+    "end": 34.86
+  },
+  {
+    "word": "under",
+    "start": 34.86,
+    "end": 35.16
+  },
+  {
+    "word": "pressure.",
+    "start": 35.16,
+    "end": 35.66
+  },
+  {
+    "word": "Maturity",
+    "start": 36.42,
+    "end": 36.84
+  },
+  {
+    "word": "is",
+    "start": 36.84,
+    "end": 37.18
+  },
+  {
+    "word": "not",
+    "start": 37.18,
+    "end": 37.48
+  },
+  {
+    "word": "pretending",
+    "start": 37.48,
+    "end": 37.94
+  },
+  {
+    "word": "the",
+    "start": 37.94,
+    "end": 38.22
+  },
+  {
+    "word": "world",
+    "start": 38.22,
+    "end": 38.48
+  },
+  {
+    "word": "is",
+    "start": 38.48,
+    "end": 38.72
+  },
+  {
+    "word": "easy.",
+    "start": 38.72,
+    "end": 39.18
+  },
+  {
+    "word": "It",
+    "start": 39.78,
+    "end": 39.84
+  },
+  {
+    "word": "is",
+    "start": 39.84,
+    "end": 39.94
+  },
+  {
+    "word": "refusing",
+    "start": 39.94,
+    "end": 40.4
+  },
+  {
+    "word": "to",
+    "start": 40.4,
+    "end": 40.76
+  },
+  {
+    "word": "let",
+    "start": 40.76,
+    "end": 40.92
+  },
+  {
+    "word": "complexity",
+    "start": 40.92,
+    "end": 41.44
+  },
+  {
+    "word": "make",
+    "start": 41.44,
+    "end": 41.86
+  },
+  {
+    "word": "you",
+    "start": 41.86,
+    "end": 42.08
+  },
+  {
+    "word": "powerless.",
+    "start": 42.08,
+    "end": 42.5
+  }
+]

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="light-spark-title light-spark-desc">
+  <title id="light-spark-title">Radiant light sparkle sticker</title>
+  <desc id="light-spark-desc">A bold yellow four-point star with an ember-orange star behind it, a cream glowing core, small sparkle glints and a thick cream die-cut edge.</desc>
+
+  <defs>
+    <!-- The big yellow star (radius 150), the ember star tucked behind it (radius 104)
+         and the cream core (radius 54). All are four-point stars centred on 0,0. -->
+    <path id="star-main" d="M 0 -150 C 21.45 -48.15 48.15 -21.45 150 0 C 48.15 21.45 21.45 48.15 0 150 C -21.45 48.15 -48.15 21.45 -150 0 C -48.15 -21.45 -21.45 -48.15 0 -150 Z"/>
+    <path id="star-diag" d="M 0 -104 C 14.87 -33.38 33.38 -14.87 104 0 C 33.38 14.87 14.87 33.38 0 104 C -14.87 33.38 -33.38 14.87 -104 0 C -33.38 -14.87 -14.87 -33.38 0 -104 Z"/>
+    <path id="star-core" d="M 0 -54 C 7.72 -17.33 17.33 -7.72 54 0 C 17.33 7.72 7.72 17.33 0 54 C -7.72 17.33 -17.33 7.72 -54 0 C -17.33 -7.72 -7.72 -17.33 0 -54 Z"/>
+    <!-- A small sparkle glint, radius 28. It is scaled down for the other glints. -->
+    <path id="glint" d="M 0 -28 C 4 -9 9 -4 28 0 C 9 4 4 9 0 28 C -4 9 -9 4 -28 0 C -9 -4 -4 -9 0 -28 Z"/>
+  </defs>
+
+  <!-- 1. A subtle hard shadow: the whole die-cut silhouette pushed down and right. -->
+  <g transform="translate(6 10)" opacity="0.22">
+    <g transform="translate(256 260) rotate(39)">
+      <use href="#star-diag" fill="#0C1A16" stroke="#0C1A16" stroke-width="60" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(256 260) rotate(-6)">
+      <use href="#star-main" fill="#0C1A16" stroke="#0C1A16" stroke-width="60" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(432 112)">
+      <use href="#glint" fill="#0C1A16" stroke="#0C1A16" stroke-width="24" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(90 102) scale(0.8)">
+      <use href="#glint" fill="#0C1A16" stroke="#0C1A16" stroke-width="24" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(424 414) scale(0.68)">
+      <use href="#glint" fill="#0C1A16" stroke="#0C1A16" stroke-width="24" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(88 402) scale(0.6)">
+      <use href="#glint" fill="#0C1A16" stroke="#0C1A16" stroke-width="24" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- 2. Cream die-cut halo. It wraps the two big stars and every glint in one
+       thick, rounded cream border. -->
+  <g>
+    <g transform="translate(256 260) rotate(39)">
+      <use href="#star-diag" fill="#FFF8E7" stroke="#FFF8E7" stroke-width="60" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(256 260) rotate(-6)">
+      <use href="#star-main" fill="#FFF8E7" stroke="#FFF8E7" stroke-width="60" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(432 112)">
+      <use href="#glint" fill="#FFF8E7" stroke="#FFF8E7" stroke-width="24" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(90 102) scale(0.8)">
+      <use href="#glint" fill="#FFF8E7" stroke="#FFF8E7" stroke-width="24" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(424 414) scale(0.68)">
+      <use href="#glint" fill="#FFF8E7" stroke="#FFF8E7" stroke-width="24" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(88 402) scale(0.6)">
+      <use href="#glint" fill="#FFF8E7" stroke="#FFF8E7" stroke-width="24" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- 3. Deep-pine outlines, 14 px thick around the big stars and glints. -->
+  <g>
+    <g transform="translate(256 260) rotate(39)">
+      <use href="#star-diag" fill="#0C1A16" stroke="#0C1A16" stroke-width="28" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(256 260) rotate(-6)">
+      <use href="#star-main" fill="#0C1A16" stroke="#0C1A16" stroke-width="28" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(432 112)">
+      <use href="#glint" fill="#0C1A16" stroke="#0C1A16" stroke-width="12" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(90 102) scale(0.8)">
+      <use href="#glint" fill="#0C1A16" stroke="#0C1A16" stroke-width="12" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(424 414) scale(0.68)">
+      <use href="#glint" fill="#0C1A16" stroke="#0C1A16" stroke-width="12" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(88 402) scale(0.6)">
+      <use href="#glint" fill="#0C1A16" stroke="#0C1A16" stroke-width="12" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- 4. Colour fills: ember star and glint behind, yellow star in front, then the
+       cream core and the remaining glints. -->
+  <g transform="translate(256 260) rotate(39)">
+    <use href="#star-diag" fill="#FF6B3D"/>
+  </g>
+  <g transform="translate(256 260) rotate(-6)">
+    <use href="#star-main" fill="#FFD447"/>
+  </g>
+  <!-- Cream glowing core with a thin pine keyline so it reads as part of the sticker. -->
+  <g transform="translate(256 260) rotate(-6)">
+    <use href="#star-core" fill="#0C1A16" stroke="#0C1A16" stroke-width="12" stroke-linejoin="round"/>
+    <use href="#star-core" fill="#FFF8E7"/>
+  </g>
+  <!-- Top-right glint: yellow. -->
+  <g transform="translate(432 112)">
+    <use href="#glint" fill="#FFD447"/>
+  </g>
+  <!-- Top-left glint: ember. -->
+  <g transform="translate(90 102) scale(0.8)">
+    <use href="#glint" fill="#FF6B3D"/>
+  </g>
+  <!-- Bottom-right glint: yellow. -->
+  <g transform="translate(424 414) scale(0.68)">
+    <use href="#glint" fill="#FFD447"/>
+  </g>
+  <!-- Bottom-left glint: cream. -->
+  <g transform="translate(88 402) scale(0.6)">
+    <use href="#glint" fill="#FFF8E7"/>
+  </g>
+</svg>
