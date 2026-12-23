@@ -43,5 +43,19 @@
   },
   "allowScripts": {
     "esbuild": false
-  }
+  },
+  "contributors": [
+    {
+      "name": "magetech904",
+      "url": "https://github.com/magetech904"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "url": "https://claude.ai"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://www.deepseek.com"
+    }
+  ]
 }

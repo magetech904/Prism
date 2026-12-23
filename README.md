@@ -134,6 +134,14 @@ The sample plan is [docs/samples/philosophy-clarity-plan.json](docs/samples/phil
 - Reference media is **not** included; the template notes store technique only. Do not reuse other people's photos, footage or brand marks without permission.
 - The video sample uses synthetic AI narration and approved footage; the stills are frames from that video.
 
+## Contributors
+
+- **magetech904** — creator, direction, scripts, footage, review and final approval.
+- **Claude** (Anthropic) — AI collaborator.
+- **DeepSeek** (DeepSeek) — AI collaborator.
+
+Full credits: [CONTRIBUTORS.md](CONTRIBUTORS.md).
+
 ## License
 
 Code in this repository is released under the **MIT License** — see [LICENSE](LICENSE). Bundled fonts are under their own OFL licences in `prism-render/public/fonts/licenses/`. Reference/template notes are technique notes, not a licence to reuse third-party media.
